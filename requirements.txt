@@ -5,3 +5,4 @@ numpy<2.2
 pillow
 av
 protobuf==4.25.9
+opencv-python-headless
